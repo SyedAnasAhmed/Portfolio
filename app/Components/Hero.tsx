@@ -1,64 +1,61 @@
-import React from "react";
-import { Spotlight } from "./Ui/Spotlight";
-import { TextGenerateEffect } from "./Ui/TextGenerateEffect";
-import MagicButton from "./Ui/MagicButton";
+import { hero, site } from "@/data";
 import { FaFileDownload, FaLocationArrow } from "react-icons/fa";
+import Button from "./Ui/MagicButton";
+import { Spotlight } from "./Ui/Spotlight";
 
 const Hero = () => {
+  const [beforeAccent] = splitHeadline(hero.headline, hero.headlineAccent);
+
   return (
-    <div className="pb-20 pt-36">
-      <div>
+    <section id="top" className="relative overflow-hidden pt-28 md:pt-36">
+      <div className="pointer-events-none absolute inset-0">
         <Spotlight
-          className="-top-40 -left-10 md:left-32 md:-top-20 h-screen"
+          className="-left-20 -top-40 h-[80vh] w-[80vw] opacity-40 md:-left-10 md:-top-20"
           fill="white"
         />
         <Spotlight
-          className="-top-10 -left-full md:left-32 md:-top-20 h-[80vh] w-[50vw]"
-          fill="purple"
+          className="left-1/3 top-10 hidden h-[60vh] w-[50vw] opacity-30 lg:block"
+          fill="#CBACF9"
         />
-        <Spotlight className="top-28 left-80 h-[80vh] w-[50vw]" fill="blue" />
-      </div>
-      <div className="h-[50rem] w-full dark:bg-black-100 bg-white  dark:bg-grid-white/[0.03] bg-grid-black/[0.2]  flex items-center justify-center absolute left-0 top-0  ">
-        <div className="absolute pointer-events-none inset-0 flex items-center justify-center dark:bg-black-100 bg-white [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)]"></div>
+        <div className="absolute inset-0 bg-grid-white/[0.025] [mask-image:radial-gradient(ellipse_at_center,black_20%,transparent_70%)]" />
       </div>
 
-      <div className="flex justify-center relative my-20 z-10  ">
-        <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col items-center justify-center">
-          <h2 className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-80:">
-            Dynamic Web Magic with Next.js
-          </h2>
+      <div className="section-shell relative z-10 flex min-h-[72vh] flex-col justify-center pb-20 md:min-h-[78vh] md:pb-28">
+        <p className="kicker mb-6">{hero.eyebrow}</p>
+        <h1 className="max-w-4xl text-[2.15rem] font-semibold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.5rem]">
+          {beforeAccent}
+          <span className="text-purple">
+            <span className="whitespace-nowrap">AI-powered</span> experiences.
+          </span>
+        </h1>
+        <p className="muted mt-6 max-w-2xl text-base md:text-lg">{hero.body}</p>
+        <p className="mt-4 text-sm text-white-200">{hero.current}</p>
 
-          <TextGenerateEffect
-            words="Transforming concepts into seamless experiences."
-            className="text-center text-[40px] md:text-5xl lg:text-5xl"
+        <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <Button
+            title="View my work"
+            href="#work"
+            icon={<FaLocationArrow />}
+            position="right"
           />
-
-          <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-            Hi! I&apos;m Anas, a Software Engineer based in Pakistan.
-          </p>
-          <div className="flex items-center md:flex-row md:gap-20 gap-5">
-            <a href="#projects">
-              <MagicButton
-                title="Show my work"
-                icon={<FaLocationArrow />}
-                position="right"
-              />
-            </a>
-            <a
-              href="https://drive.google.com/file/d/1xQf29OoD6MhqONUjzzkdIZGpLKd165OQ/view?usp=sharing"
-              target="_blank"
-            >
-              <MagicButton
-                title="Download my resume"
-                icon={<FaFileDownload />}
-                position="left"
-              />
-            </a>
-          </div>
+          <Button
+            title="Download resume"
+            href={site.resume}
+            icon={<FaFileDownload />}
+            position="left"
+            variant="secondary"
+            external
+            className="min-w-[180px]"
+          />
         </div>
       </div>
-    </div>
+    </section>
   );
 };
+
+function splitHeadline(headline: string, accent: string) {
+  if (!headline.endsWith(accent)) return [headline + " ", ""] as const;
+  return [headline.slice(0, headline.length - accent.length), accent] as const;
+}
 
 export default Hero;

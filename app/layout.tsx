@@ -15,24 +15,50 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Anas's Portfolio",
-  description: "Modern & Minimalist Dev Portfolio",
+  title: "Syed Anas Ahmed — Junior Software Engineer",
+  description:
+    "Portfolio of Syed Anas Ahmed, a Junior Software Engineer building full-stack applications, AI-powered products and modern web and mobile experiences.",
+  keywords: [
+    "Syed Anas Ahmed",
+    "Junior Software Engineer",
+    "Full-stack developer",
+    "Karachi",
+    "React",
+    "Node.js",
+    "AI",
+    "GenAI",
+  ],
+  authors: [{ name: "Syed Anas Ahmed" }],
+  creator: "Syed Anas Ahmed",
+  openGraph: {
+    title: "Syed Anas Ahmed — Junior Software Engineer",
+    description:
+      "Portfolio of Syed Anas Ahmed, a Junior Software Engineer building full-stack applications, AI-powered products and modern web and mobile experiences.",
+    type: "website",
+    locale: "en_US",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Syed Anas Ahmed — Junior Software Engineer",
+    description:
+      "Portfolio of Syed Anas Ahmed, a Junior Software Engineer building full-stack applications, AI-powered products and modern web and mobile experiences.",
+  },
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
-}> ) {
+}>) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}
       >
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
-          enableSystem
+          enableSystem={false}
           disableTransitionOnChange
         >
           {children}

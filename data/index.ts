@@ -1,229 +1,274 @@
+export const site = {
+  name: "Syed Anas Ahmed",
+  shortName: "Anas",
+  role: "Junior Software Engineer",
+  location: "Karachi, Pakistan",
+  experience: "~1.5 years",
+  company: "Salsoft Technologies",
+  email: "syedanasahmed412@gmail.com",
+  resume:
+    "https://drive.google.com/file/d/1sz6d6Ke76M4REm6h7RZXA8so93JZN302/view?usp=drivesdk",
+  github: "https://github.com/SyedAnasAhmed",
+  linkedin: "https://www.linkedin.com/in/syedanasahmed412",
+};
+
 export const navItems = [
   { name: "About", link: "#about" },
-  { name: "Projects", link: "#projects" },
-  { name: "Testimonials", link: "#testimonials" },
+  { name: "Experience", link: "#experience" },
+  { name: "Work", link: "#work" },
+  { name: "Skills", link: "#skills" },
+  { name: "Education", link: "#education" },
   { name: "Contact", link: "#contact" },
 ];
 
-export const gridItems = [
-  {
-    id: 1,
-    title: "I prioritize client collaboration, fostering open communication ",
-    description: "",
-    className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
-    imgClassName: "w-full h-full",
-    titleClassName: "justify-end",
-    img: "/b1.svg",
-    spareImg: "",
-  },
-  {
-    id: 2,
-    title: "I'm very flexible with time zone communications",
-    description: "",
-    className: "lg:col-span-2 md:col-span-3 md:row-span-2",
-    imgClassName: "",
-    titleClassName: "justify-start",
-    img: "",
-    spareImg: "",
-  },
-  {
-    id: 3,
-    title: "My tech stack",
-    description: "I constantly try to improve",
-    className: "lg:col-span-2 md:col-span-3 md:row-span-2",
-    imgClassName: "",
-    titleClassName: "justify-center",
-    img: "",
-    spareImg: "",
-  },
-  {
-    id: 4,
-    title: "Tech enthusiast with a passion for development.",
-    description: "",
-    className: "lg:col-span-2 md:col-span-3 md:row-span-1",
-    imgClassName: "",
-    titleClassName: "justify-start",
-    img: "/grid.svg",
-    spareImg: "/b4.svg",
-  },
+export const hero = {
+  eyebrow: "Junior Software Engineer · Karachi, Pakistan",
+  headline: "Building full-stack products and AI-powered experiences.",
+  headlineAccent: "AI-powered experiences.",
+  body: "I’m Anas, a Junior Software Engineer focused on building reliable full-stack applications, AI-integrated products, and thoughtful digital experiences.",
+  current: "Currently at Salsoft Technologies",
+};
 
+export const about = {
+  kicker: "01 — About",
+  title: "Engineering with range, not just a stack.",
+  paragraphs: [
+    "I work as a Junior Software Engineer at Salsoft Technologies, with around 1.5 years of professional experience. Most days I move between backend APIs, web and mobile clients, and the integration work that actually makes a feature usable.",
+    "I write a lot of Node.js and TypeScript, ship React and React Native interfaces, and use Python/FastAPI when a service needs an AI or ML layer. That includes practical RAG and LLM work—not just calling an API and hoping for the best.",
+    "I like owning a feature when the spec is incomplete: making a technical call, documenting the contract, and getting the frontend, backend, and data talking to each other. I’m currently pursuing an MS in Computer Science at IBA Karachi.",
+  ],
+  snapshot: [
+    { label: "Role", value: "Junior Software Engineer" },
+    { label: "Company", value: "Salsoft Technologies" },
+    { label: "Experience", value: "~1.5 years" },
+    { label: "Location", value: "Karachi, Pakistan" },
+    { label: "Focus", value: "Full-stack · AI-integrated apps" },
+    { label: "Studying", value: "MS CS, IBA Karachi" },
+  ],
+};
+
+export const experience = [
   {
-    id: 5,
-    title: "Currently working on my Final Year Project",
-    description: "The Inside Scoop",
-    className: "md:col-span-3 md:row-span-2",
-    imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
-    titleClassName: "justify-center md:justify-start lg:justify-center",
-    img: "/b5.svg",
-    spareImg: "/grid.svg",
+    id: "salsoft",
+    company: "Salsoft Technologies",
+    title: "Junior Software Engineer",
+    period: "2025 – Present",
+    location: "Karachi, Pakistan",
+    summary:
+      "Full-stack engineering across backend APIs, web and mobile clients, and third-party integrations—often with incomplete specs and more than one project in flight.",
+    points: [
+      "Build and maintain backend APIs in Node.js, Express, and TypeScript.",
+      "Work across web and React Native integrations with MongoDB, PostgreSQL, and MySQL.",
+      "Ship reusable backend modules and help other developers with API contracts, Postman, and backend debugging.",
+      "Integrate third-party and AI APIs, and make technical decisions when detailed specifications are not available.",
+      "Contribute to development workflow improvements while shipping under tight deadlines.",
+    ],
+    tags: [
+      "Node.js",
+      "Express",
+      "TypeScript",
+      "React",
+      "React Native",
+      "MongoDB",
+      "PostgreSQL",
+      "MySQL",
+      "REST APIs",
+    ],
   },
   {
-    id: 6,
-    title: "Do you want to start a project together?",
-    description: "",
-    className: "lg:col-span-2 md:col-span-3 md:row-span-1",
-    imgClassName: "",
-    titleClassName: "justify-center md:max-w-full max-w-60 text-center",
-    img: "",
-    spareImg: "",
+    id: "kodexo",
+    company: "Kodexo Labs",
+    title: "AI Intern · Future Innovators Program",
+    period: "Previous",
+    location: "",
+    summary:
+      "Hands-on AI application development: RAG pipelines, LLM features, and the backend/frontend work required to put them in a product.",
+    points: [
+      "Built LLM applications with FastAPI, LangChain, and Next.js.",
+      "Worked on RAG systems, vector databases, and generative AI features backed by PostgreSQL and MongoDB.",
+      "Explored agentic AI patterns inside real application workflows rather than isolated prompt demos.",
+    ],
+    tags: [
+      "FastAPI",
+      "Next.js",
+      "LangChain",
+      "RAG",
+      "LLMs",
+      "Vector DBs",
+      "PostgreSQL",
+      "MongoDB",
+    ],
   },
 ];
 
-export const projects = [
+export const education = [
   {
-    id: 1,
+    id: "iba",
+    school: "IBA Karachi",
+    degree: "Master's in Computer Science",
+    period: "Aug 2026 – Present",
+    note: "Current graduate studies alongside professional work.",
+  },
+  {
+    id: "duet",
+    school: "Dawood University of Engineering & Technology",
+    degree: "BS Computer Science",
+    period: "2021 – 2025",
+    note: "Undergraduate foundation in software engineering and systems.",
+  },
+];
+
+export const skillGroups = [
+  {
+    title: "Frontend",
+    items: [
+      "React",
+      "Next.js",
+      "React Native",
+      "TypeScript",
+      "JavaScript",
+      "Tailwind CSS",
+      "Material UI",
+      "Chakra UI",
+    ],
+  },
+  {
+    title: "Backend",
+    items: [
+      "Node.js",
+      "Express.js",
+      "TypeScript",
+      "Python",
+      "FastAPI",
+      "REST APIs",
+      "JWT / authentication",
+    ],
+  },
+  {
+    title: "AI / GenAI",
+    items: [
+      "LLM applications",
+      "RAG",
+      "LangChain",
+      "Vector databases",
+      "Generative AI",
+      "AI API integration",
+      "Agentic AI concepts",
+    ],
+  },
+  {
+    title: "Databases",
+    items: ["MongoDB", "PostgreSQL", "MySQL", "Prisma", "Mongoose"],
+  },
+  {
+    title: "DevOps / Tools",
+    items: [
+      "Git",
+      "GitHub",
+      "GitHub Actions",
+      "Vercel",
+      "AWS EC2",
+      "Nginx",
+      "Postman",
+      "cPanel",
+    ],
+  },
+];
+
+export const featuredProject = {
+  title: "AgroSense",
+  tagline: "Diagnose. Grow. Connect.",
+  description:
+    "An AI-powered mobile platform for smarter crop management, combining crop disease diagnosis with an agriculture marketplace, community Q&A and weather information.",
+  role: "Solo-built product — designed, trained, and shipped independently as a final-year project.",
+  problem:
+    "Crop disease is hard to catch early without a specialist on site, and farmers still have to jump between diagnosis, market information, weather, and community advice.",
+  solution:
+    "A single mobile app that classifies disease from a camera photo, then keeps marketplace, Q&A, weather, and profiles in the same product.",
+  technology:
+    "React Native and Expo on the client, Node.js and MongoDB for product APIs, FastAPI serving a MobileNetV3 Small classifier.",
+  result:
+    "Tested across 500+ real images, with roughly sub-second inference during testing, covering tomato, guava, rice, cotton, and mango.",
+  stack: [
+    "React Native",
+    "Expo Router",
+    "TypeScript",
+    "Node.js",
+    "MongoDB",
+    "FastAPI",
+    "MobileNetV3 Small",
+  ],
+  crops: ["Tomato", "Guava", "Rice", "Cotton", "Mango"],
+  features: [
+    "Camera-based crop disease diagnosis",
+    "AI/ML image classification",
+    "Agriculture marketplace",
+    "Community Q&A",
+    "Weather information",
+    "User profiles",
+  ],
+};
+
+export const selectedProjects = [
+  {
+    id: "ai-image-generator",
     title: "AI Image Generator",
-    des: "An AI-powered image generator utilizing the OpenAI API to create images based on user input.",
+    description:
+      "MERN app that turns a text prompt into an image through the OpenAI API, with a straightforward generation and gallery flow.",
     img: "/DALL-Eclone.png",
-    iconLists: [
-      "/re.svg",
-      "/tail.svg",
-      "/js.png",
-      "/node.png",
-      "/mongologo.png",
-    ],
-    link: "https://github.com/SyedAnasAhmed/AI_IMAGE_GENEREATOR-MERN.git",
+    stack: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
+    href: "https://github.com/SyedAnasAhmed/AI_IMAGE_GENEREATOR-MERN.git",
   },
   {
-    id: 2,
+    id: "project-dashboard",
     title: "Project Management Dashboard",
-    des: "A simple yet interactive project management dashboard created using Next.js",
+    description:
+      "A compact Next.js dashboard for tracking work, with a practical layout rather than a full project-management suite.",
     img: "/Task-Frontend.png",
-    iconLists: ["/next.svg", "/chakralogo.png", "/js.png", "/mongologo.png"],
-    link: "https://github.com/SyedAnasAhmed/nextjs-dashboard.git",
+    stack: ["Next.js", "Chakra UI", "MongoDB"],
+    href: "https://github.com/SyedAnasAhmed/nextjs-dashboard.git",
   },
   {
-    id: 3,
+    id: "ecommerce",
     title: "E-Commerce Application",
-    des: "An e-commerce application designed for a seamless and intuitive shopping experience.",
+    description:
+      "A MERN storefront focused on a clean shopping path: browsing, product detail, and a familiar e-commerce layout.",
     img: "/noonclone ss.png",
-    iconLists: [
-      "/re.svg",
-      "/mui.png",
-      "/js.png",
-      "/node.png",
-      "/mongologo.png",
-    ],
-    link: "https://github.com/SyedAnasAhmed/task-MERN.git",
+    stack: ["React", "Node.js", "MongoDB", "Material UI"],
+    href: "https://github.com/SyedAnasAhmed/task-MERN.git",
   },
   {
-    id: 4,
-    title: "Miami-Vice Website",
-    des: "Created a vibrant Miami Vice 40th Anniversary web app with event details, an interactive countdown, and easy navigation.",
+    id: "miami-vice",
+    title: "Miami Vice Website",
+    description:
+      "A 40th-anniversary event site with schedule details, an interactive countdown, and straightforward navigation.",
     img: "/miami-vice-ss.png",
-    iconLists: ["/re.svg", "/tail.svg", "/js.png"],
-    link: "https://github.com/SyedAnasAhmed/ReactJs-task.git",
+    stack: ["React", "Tailwind CSS", "JavaScript"],
+    href: "https://github.com/SyedAnasAhmed/ReactJs-task.git",
   },
 ];
 
-export const testimonials = [
+export const howIWork = [
   {
-    quote:
-      "Collaborating with  was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. 's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand,  is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
+    step: "01",
+    title: "Clarify the actual constraint",
+    body: "I start with the user problem, the data we have, and the smallest version that still works. When a spec is thin, I make a technical call and write down the contract so the rest of the team can move.",
   },
   {
-    quote:
-      "Collaborating with  was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. 's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand,  is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
+    step: "02",
+    title: "Build across the seam",
+    body: "Most of the work I do lives between APIs, clients, and data. I care about auth, payload shapes, and the paths that break in production—not only the screen that looks finished.",
   },
   {
-    quote:
-      "Collaborating with  was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. 's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand,  is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with  was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. 's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand,  is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
-  },
-  {
-    quote:
-      "Collaborating with  was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. 's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand,  is the ideal partner.",
-    name: "Michael Johnson",
-    title: "Director of AlphaStream Technologies",
+    step: "03",
+    title: "Leave it usable",
+    body: "I integrate third-party and AI APIs, keep Postman collections and backend modules in a state other developers can pick up, and tighten the workflow when it starts getting in the way.",
   },
 ];
 
-export const companies = [
-  {
-    id: 1,
-    name: "cloudinary",
-    img: "/cloud.svg",
-    nameImg: "/cloudName.svg",
-  },
-  {
-    id: 2,
-    name: "appwrite",
-    img: "/app.svg",
-    nameImg: "/appName.svg",
-  },
-  {
-    id: 3,
-    name: "HOSTINGER",
-    img: "/host.svg",
-    nameImg: "/hostName.svg",
-  },
-  {
-    id: 4,
-    name: "stream",
-    img: "/s.svg",
-    nameImg: "/streamName.svg",
-  },
-  {
-    id: 5,
-    name: "docker.",
-    img: "/dock.svg",
-    nameImg: "/dockerName.svg",
-  },
-];
-
-export const workExperience = [
-  {
-    id: 1,
-    title: "Dawood UET         2021-2025",
-    desc: "Final year BSCS undergraduate student at Dawood UET.",
-    className: "md:col-span-2",
-    thumbnail: "/exp2.svg",
-  },
-  // {
-  //   id: 2,
-  //   title: "Mobile App Dev - JSM Tech",
-  //   desc: "Designed and developed mobile app for both iOS & Android platforms using React Native.",
-  //   className: "md:col-span-2", // change to md:col-span-2
-  //   thumbnail: "/exp2.svg",
-  // },
-  // {
-  //   id: 3,
-  //   title: "Freelance App Dev Project",
-  //   desc: "Led the dev of a mobile app for a client, from initial concept to deployment on app stores.",
-  //   className: "md:col-span-2", // change to md:col-span-2
-  //   thumbnail: "/exp3.svg",
-  // },
-  {
-    id: 2,
-    title: "Full-Stack Developer Freelancer",
-    desc: "Developed and maintained scalable web-applications using MERN stack.",
-    className: "md:col-span-2",
-    thumbnail: "/exp4.svg",
-  },
-];
-
-export const socialMedia = [
-  {
-    id: 1,
-    img: "/git.svg",
-  },
-  {
-    id: 2,
-    img: "/twit.svg",
-  },
-  {
-    id: 3,
-    img: "/link.svg",
-  },
+export const socials = [
+  { name: "Email", href: `mailto:${site.email}` },
+  { name: "GitHub", href: site.github },
+  { name: "LinkedIn", href: site.linkedin },
+  { name: "Resume", href: site.resume },
 ];

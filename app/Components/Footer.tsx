@@ -1,58 +1,47 @@
-import React from "react";
-import MagicButton from "./Ui/MagicButton";
+import { site, socials } from "@/data";
 import { FaLocationArrow } from "react-icons/fa";
-import { socialMedia } from "@/data";
-import Link from "next/link";
-import Image from "next/image";
+import Button from "./Ui/MagicButton";
 
 const Footer = () => {
   return (
-    <footer className="w-full mb-[100px] md:mb-5 pb-10 " id="contact">
-      <div className="flex flex-col items-center">
-        <h1 className="heading lg:max-w-[45vw] ">
-          Ready to take <span className="text-purple">your</span> digital
-          presence to the next level?
-        </h1>
-        <p className="text-white-200 md:mt-10 my-5 text-center ">
-          Reach out to me today and let&apos;s discuss how I can help you
-          acheive your goals!
-        </p>
-        <a href="mailto:syedanasahmed412@gmail.com">
-          <MagicButton
-            title="Let's get in touch."
-            position="right"
-            icon={<FaLocationArrow />}
-          />
-        </a>
-      </div>
+    <footer id="contact" className="section-y pt-10">
+      <div className="section-shell">
+        <div className="surface px-6 py-12 text-center md:px-12 md:py-16">
+          <p className="kicker">08 — Contact</p>
+          <h2 className="heading mx-auto mt-4 max-w-2xl">
+            If you want to talk about a product, an API, or an AI feature, email is the fastest path.
+          </h2>
+          <p className="muted mx-auto mt-4 max-w-xl">
+            I read mail at {site.email}. GitHub and LinkedIn are linked below if you want the longer trail.
+          </p>
+          <div className="mt-8 flex justify-center">
+            <Button
+              title="Let's get in touch"
+              href={`mailto:${site.email}`}
+              icon={<FaLocationArrow />}
+              position="right"
+            />
+          </div>
+        </div>
 
-      <div className="flex mt-16 md:flex-row flex-col justify-between gap-5 items-center">
-        <p className="md:text-base text-sm md:font-normal font-light ">
-          Copyright © 2024 Syed Anas Ahmed
-        </p>
-        <div className="flex items-center md:gap-3 gap-6">
-          {socialMedia.map((profile) => (
-            <div
-              key={profile.id}
-              className="w-10 h-10 cursor-pointer flex justify-center items-center backdrop-blur-lg saturate-180 bg-opacity-75 bg-black-200 rounded-lg border border-black-200"
-            >
-              {profile.id===1 ? 
-              <Link href={"https://github.com/Syedanasahmed"} target="_blank " >
-                <Image  src={profile.img} width={20} height={20} alt="" />
-              </Link>
-              : profile.id===3 ? 
-              <Link href={"https://www.linkedin.com/in/syed-anas-ahmed-0211aa249"} target="_blank " >
-                <Image src={profile.img} width={20} height={20} alt="" />
-              </Link> 
-              :
-              <Link href={"https://www.x.com/AnasAhm78817182"} target="_blank">
-                <Image src={profile.img} width={20} height={20} alt="" />
-              </Link> }
-              
-            
-            
-            </div>
-          ))}
+        <div className="mt-10 flex flex-col items-center justify-between gap-6 border-t border-white/[0.06] pt-8 md:flex-row">
+          <p className="text-sm text-white-200">
+            © 2026 {site.name}
+          </p>
+          <ul className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+            {socials.map((item) => (
+              <li key={item.name}>
+                <a
+                  href={item.href}
+                  target={item.href.startsWith("mailto:") ? undefined : "_blank"}
+                  rel={item.href.startsWith("mailto:") ? undefined : "noopener noreferrer"}
+                  className="text-sm text-white-100 transition-colors hover:text-white"
+                >
+                  {item.name}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </footer>
