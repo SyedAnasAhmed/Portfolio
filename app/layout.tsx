@@ -15,13 +15,13 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Syed Anas Ahmed — Junior Software Engineer",
+  title: "Syed Anas Ahmed — Full-Stack Software Engineer",
   description:
-    "Portfolio of Syed Anas Ahmed, a Junior Software Engineer building full-stack applications, AI-powered products and modern web and mobile experiences.",
+    "Portfolio of Syed Anas Ahmed, a full-stack software engineer building web products, backend systems, and AI-powered applications.",
   keywords: [
     "Syed Anas Ahmed",
-    "Junior Software Engineer",
-    "Full-stack developer",
+    "Full-Stack Software Engineer",
+    "AI engineer",
     "Karachi",
     "React",
     "Node.js",
@@ -31,17 +31,17 @@ export const metadata: Metadata = {
   authors: [{ name: "Syed Anas Ahmed" }],
   creator: "Syed Anas Ahmed",
   openGraph: {
-    title: "Syed Anas Ahmed — Junior Software Engineer",
+    title: "Syed Anas Ahmed — Full-Stack Software Engineer",
     description:
-      "Portfolio of Syed Anas Ahmed, a Junior Software Engineer building full-stack applications, AI-powered products and modern web and mobile experiences.",
+      "Portfolio of Syed Anas Ahmed, a full-stack software engineer building web products, backend systems, and AI-powered applications.",
     type: "website",
     locale: "en_US",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Syed Anas Ahmed — Junior Software Engineer",
+    title: "Syed Anas Ahmed — Full-Stack Software Engineer",
     description:
-      "Portfolio of Syed Anas Ahmed, a Junior Software Engineer building full-stack applications, AI-powered products and modern web and mobile experiences.",
+      "Portfolio of Syed Anas Ahmed, a full-stack software engineer building web products, backend systems, and AI-powered applications.",
   },
 };
 

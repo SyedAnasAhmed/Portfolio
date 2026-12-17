@@ -8,8 +8,8 @@ const Skills = () => {
       <div className="section-shell">
         <SectionHeading
           kicker="05 — Skills"
-          title="Full-stack first, with AI as a working layer."
-          description="The core of the work is still product engineering: clients, APIs, and data. GenAI sits on top of that, not instead of it."
+          title="Full-stack engineering, with AI in the product."
+          description="Clients, APIs, and data on one side. RAG, LLMs, and AI integrations on the other. The work is shipping both as one system."
         />
 
         <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">

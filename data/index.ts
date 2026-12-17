@@ -1,13 +1,13 @@
 export const site = {
   name: "Syed Anas Ahmed",
   shortName: "Anas",
-  role: "Junior Software Engineer",
+  role: "Full-Stack Software Engineer",
   location: "Karachi, Pakistan",
   experience: "~1.5 years",
   company: "Salsoft Technologies",
   email: "syedanasahmed412@gmail.com",
   resume:
-    "https://drive.google.com/file/d/1sz6d6Ke76M4REm6h7RZXA8so93JZN302/view?usp=drivesdk",
+    "https://drive.google.com/file/d/1_zL9ll3p2xKhrUDBNdw7YDZq5mFBxodW/view?usp=drivesdk",
   github: "https://github.com/SyedAnasAhmed",
   linkedin: "https://www.linkedin.com/in/syedanasahmed412",
 };
@@ -22,10 +22,10 @@ export const navItems = [
 ];
 
 export const hero = {
-  eyebrow: "Junior Software Engineer · Karachi, Pakistan",
+  eyebrow: "Full-Stack Software Engineer · AI · Karachi, Pakistan",
   headline: "Building full-stack products and AI-powered experiences.",
   headlineAccent: "AI-powered experiences.",
-  body: "I’m Anas, a Junior Software Engineer focused on building reliable full-stack applications, AI-integrated products, and thoughtful digital experiences.",
+  body: "I’m Anas, a full-stack software engineer focused on reliable web products and AI-integrated applications—from APIs and clients through to RAG, LLM, and GenAI features.",
   current: "Currently at Salsoft Technologies",
 };
 
@@ -33,16 +33,16 @@ export const about = {
   kicker: "01 — About",
   title: "Engineering with range, not just a stack.",
   paragraphs: [
-    "I work as a Junior Software Engineer at Salsoft Technologies, with around 1.5 years of professional experience. Most days I move between backend APIs, web and mobile clients, and the integration work that actually makes a feature usable.",
+    "I work as a full-stack software engineer at Salsoft Technologies, with around 1.5 years of professional experience. Most days I move between backend APIs, web and mobile clients, and the AI integrations that actually make a feature usable.",
     "I write a lot of Node.js and TypeScript, ship React and React Native interfaces, and use Python/FastAPI when a service needs an AI or ML layer. That includes practical RAG and LLM work—not just calling an API and hoping for the best.",
-    "I like owning a feature when the spec is incomplete: making a technical call, documenting the contract, and getting the frontend, backend, and data talking to each other. I’m currently pursuing an MS in Computer Science at IBA Karachi.",
+    "I like owning a feature when the spec is incomplete: making a technical call, documenting the contract, and getting the frontend, backend, data, and model layer talking to each other. I’m currently pursuing an MS in Computer Science at IBA Karachi.",
   ],
   snapshot: [
-    { label: "Role", value: "Junior Software Engineer" },
+    { label: "Role", value: "Full-Stack Software Engineer" },
     { label: "Company", value: "Salsoft Technologies" },
     { label: "Experience", value: "~1.5 years" },
     { label: "Location", value: "Karachi, Pakistan" },
-    { label: "Focus", value: "Full-stack · AI-integrated apps" },
+    { label: "Focus", value: "Full-stack · AI / GenAI" },
     { label: "Studying", value: "MS CS, IBA Karachi" },
   ],
 };
@@ -51,11 +51,11 @@ export const experience = [
   {
     id: "salsoft",
     company: "Salsoft Technologies",
-    title: "Junior Software Engineer",
+    title: "Software Engineer",
     period: "2025 – Present",
     location: "Karachi, Pakistan",
     summary:
-      "Full-stack engineering across backend APIs, web and mobile clients, and third-party integrations—often with incomplete specs and more than one project in flight.",
+      "Full-stack and AI-integrated engineering across backend APIs, web and mobile clients, and third-party services—often with incomplete specs and more than one project in flight.",
     points: [
       "Build and maintain backend APIs in Node.js, Express, and TypeScript.",
       "Work across web and React Native integrations with MongoDB, PostgreSQL, and MySQL.",
@@ -73,6 +73,7 @@ export const experience = [
       "PostgreSQL",
       "MySQL",
       "REST APIs",
+      "AI APIs",
     ],
   },
   {
